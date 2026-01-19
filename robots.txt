@@ -1,0 +1,8 @@
+# Robots.txt for Sonal & Vishwa Doshi
+# https://sonalandvishwadoshi.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location (update after deploying)
+Sitemap: https://sonalandvishwadoshi.com/sitemap.xml
